@@ -28,5 +28,5 @@ KlondStick — banale finirlo nel minor tempo possibile in tutto il mondo?
 SpiderLip — spider ma con classe.
 StormCell — Freecell, come deve essere
 Color Relax — Scegli una tela e colorala al tuo ritmo.
-Tutti i giochi sono su tsgames.org.
+Tutti i giochi sono su https://tsgames.org
 https://volpedilochness.itch.io/
