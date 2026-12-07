@@ -1,5 +1,5 @@
 # tsgames-catalog
-TSGames - giochi da aprire nel browser anche su smartphone, gratis: catalogo completo su tsgames.orh
+TSGames - giochi da aprire nel browser anche su smartphone, gratis: catalogo completo su tsgames.org
 TSGames
 Visita TSGames.org
 Storie da vivere, avventure da giocare
