@@ -1,7 +1,7 @@
 # tsgames-catalog
-TSGames - giochi da aprire nel browser anche su smartphone, gratis: catalogo completo su tsgames.org
+TSGames - giochi da aprire nel browser anche su smartphone, gratis: catalogo completo su https://tsgames.org
 TSGames
-Visita TSGames.org
+Visita https://TSGames.org
 Storie da vivere, avventure da giocare
 Teseo e Arianna — Sfida il Minotauro e ritrova l’uscita.
 Loki e Idunn — Aiuta Loki a ritrovare Idunn.
